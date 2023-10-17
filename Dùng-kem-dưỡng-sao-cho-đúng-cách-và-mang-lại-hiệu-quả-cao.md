@@ -1,0 +1,7 @@
+
+Kem dưỡng ẩm từ lâu đã trở thành một phần của thói quen chăm sóc da. Môi trường ngày càng ô nhiễm, khói bụi, cộng với áp lực công việc, chế độ sinh hoạt không hợp lý… khiến làn da có xu hướng ngày càng xấu đi. Theo thời gian, da sẽ mất dần đi độ đàn hồi vốn có. Để giúp cải thiện tình trạng này, bạn cần phải có một chế độ chăm sóc da đặc biệt. Nếu không cấp ẩm đầy đủ cho da, làn da của bạn sẽ phải đối mặt với rất nhiều vấn đề khác nhau như:
+
+Da khô là điều đầu tiên xảy ra khi bạn không sử dụng kem dưỡng ẩm. Việc bỏ qua bước chăm sóc da thiết yếu này có thể khiến da bạn trở nên khô sần. Bất kể là mùa nào trong năm. Chúng ta cũng đều nên sử dụng kem dưỡng ẩm cho da để tránh tình trạng da khô ráp, thiếu sức sống.
+Ngoài da khô thì nếp nhăn cũng chính một trong những điều khủng khiếp khác có thể xảy ra. Không dưỡng ẩm cho da thường xuyên sẽ xuất hiện dấu hiệu lão hóa sớm. Như nếp nhăn và vết chân chim.
+Thiếu ẩm cũng là nguyên nhân dẫn đến da sạm màu và thâm nám. Làn da được dưỡng ẩm đủ sẽ trở nên tươi sáng tự nhiên. Ngược lại, da thiếu nước sẽ xỉn màu và thiếu sức sống. Để khắc phục tình trạng này bạn có thể ngăn ngừa bằng cách cung cấp đủ độ ẩm thiết yếu cho làn da. Phục hồi sự đầy đặn và làm mờ nếp nhăn. Đồng thời chống nắng để bảo vệ da toàn diện khỏi các tia UV gây hại bằng kem dưỡng chống nắng.
+Bạn có thể xem thêm một số sản phẩm tại website: [FYS Cosmetics](https://fyscosmetics.com/)
